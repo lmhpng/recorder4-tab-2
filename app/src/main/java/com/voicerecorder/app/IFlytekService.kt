@@ -12,7 +12,7 @@ import java.net.URL
 
 object IFlytekService {
 
-    private const val API_KEY = "sk-avlzbdvmsqmkcyezwhtvygllpkzbnjpcswbttswiishevoto"
+    private const val API_KEY = "sk-ubwgiqrvaqpaqlnhdaicghhtdslrrxidlmkbvcnhngufwshg"
     private const val TRANSCRIPTION_URL = "https://api.siliconflow.cn/v1/audio/transcriptions"
     private const val CHAT_URL = "https://api.siliconflow.cn/v1/chat/completions"
     private const val BOUNDARY = "----FormBoundary7MA4YWxkTrZu0gW"
